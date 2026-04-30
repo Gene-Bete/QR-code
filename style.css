@@ -1,0 +1,71 @@
+ @charset "UFT_8";
+ @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kaushan+Script&family=Outfit:wght@100..900&family=Passion+One:wght@400;700;900&family=Sriracha&display=swap');
+
+ * {
+     margin: 0;
+     padding: 0;
+ }
+
+ body {
+     font-family: 'outfit', sans-serif;
+     background-color: hsl(212, 45%, 89%);
+     min-height: 100vh;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+     font-size: 15px;
+ }
+
+ .container {
+     max-width: 360px;
+     margin: auto auto;
+
+
+ }
+
+ .card {
+     background-color: hsl(0, 0%, 100%);
+     padding: 18px;
+     border-radius: 18px;
+     text-align: center;
+ }
+
+ .card img {
+     width: 100%;
+     border-radius: 12px;
+ }
+
+ .text {
+     padding: 22px 10px;
+ }
+
+ .text h2 {
+     color: hsl(218, 44%, 22%);
+     padding-bottom: 15px;
+
+ }
+
+ .text p {
+     color: hsl(220, 15%, 55%);
+ }
+
+ footer {
+     text-align: center;
+     font-size: 1rem;
+     background-color: rgba(0, 94, 255, 0.693);
+     color: white;
+     margin-top: 2rem;
+     padding-bottom: 1rem;
+
+ }
+
+ footer a {
+     color: black;
+     text-decoration: none;
+     font-weight: bold;
+ }
+
+ footer a:hover {
+     text-decoration: underline;
+     color: rgb(51, 100, 128);
+ }
